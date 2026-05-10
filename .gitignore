@@ -1,0 +1,13 @@
+# Secrets
+.env
+
+# Runtime State
+envs/
+logs/
+
+# Python Cache
+__pycache__/
+*.pyc
+
+# OS Files
+.DS_Store
